@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Слайд-шоу</title>
+<style>
+body{font-family:Arial,sans-serif;text-align:center;margin:40px 16px}
+button,input,select{font-size:1.1em;padding:6px 14px;margin:6px}
+img{display:none;max-width:100%;height:auto;margin:0 auto;animation:fade .6s}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+</style>
+</head>
+<body>
+<div>
+  <img src="image1.jpg" alt="Слайд 1">
+  <img src="image2.jpg" alt="Слайд 2">
+  <img src="image3.jpg" alt="Слайд 3">
+  <img src="image4.jpg" alt="Слайд 4">
+</div>
+<button onclick="previousImage()">Назад</button>
+<button id="play" onclick="togglePlay()">Старт</button>
+<button onclick="nextImage()">Вперёд</button>
+<script src="slideshow.js"></script>
+</body>
+</html>
